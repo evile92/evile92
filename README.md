@@ -44,19 +44,21 @@ An AI-powered interactive English learning platform (Web PWA & Android app) desi
 | **[FactCheck Desk](https://github.com/evile92/factcheck-ai)** | Multimodal fact-checking and news verification platform with real-time cross-lingual evidence retrieval, OCR (`Tesseract.js`), and metadata inspection. | `Next.js 15` `TypeScript` `Tailwind CSS v4` | [Repo](https://github.com/evile92/factcheck-ai) · [Live Demo](https://factcheck-desk.netlify.app/) |
 | **[Subtitle Studio](https://github.com/evile92/subtitle-studio)** | AI-assisted movie and TV subtitle translation and synchronization platform preserving full story context. | `Next.js` `React` `TypeScript` `Zod` | [Repo](https://github.com/evile92/subtitle-studio) · [Live Demo](https://subtitle-studio-xi.vercel.app) |
 | **[CineHarvest](https://github.com/evile92/cineharvest)** | Python & Playwright scraper and web app that extracts movie/series watchlists from public and private Google Collections into TXT, JSON, CSV, Letterboxd CSV, and Markdown. | `Python` `Playwright` `Streamlit` | [Repo](https://github.com/evile92/cineharvest) · [Live App](https://cineharvest.streamlit.app) |
-| **[CritiPeek](https://github.com/evile92/RateFlix)** | Lightweight Chromium Manifest V3 extension (Opera, Opera GX, Chrome) that injects IMDb and Rotten Tomatoes ratings into Netflix with 250ms hover debouncing and 7-day caching. | `JavaScript` `Manifest V3` `OMDb API` | [Repo](https://github.com/evile92/RateFlix) |
+| **[CritiPeek](https://github.com/evile92/CritiPeek)** | Lightweight Chromium Manifest V3 extension (Opera, Opera GX, Chrome) that injects IMDb and Rotten Tomatoes ratings into Netflix with 250ms hover debouncing and 7-day caching. | `JavaScript` `Manifest V3` `OMDb API` | [Repo](https://github.com/evile92/CritiPeek) |
 
 ### Interactive Apps & Simulators
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **[TetoWay](https://github.com/evile92/TetoWay)** | Interactive public transit map and trip planner for Tetouan & region with vector basemaps and spatial routing. | `React` `TypeScript` `MapLibre GL` `PMTiles` | [Repo](https://github.com/evile92/TetoWay) · [Live App](https://tetoway.vercel.app) |
 | **[Morocco: State & Government Simulator](https://github.com/evile92/morocco-simulator)** | Bilingual (Arabic/English) political, macroeconomic, social, diplomatic, and hydraulic simulator covering a 60-month mandate. | `React` `TypeScript` `Recharts` `Tailwind CSS` | [Repo](https://github.com/evile92/morocco-simulator) |
 | **[Mizaji](https://github.com/evile92/Mizaji-qpp)** | Sarcastic weather companion and Islamic prayer times PWA featuring a modern glassmorphism UI. | `React` `Vite` `Tailwind CSS` `PWA` | [Repo](https://github.com/evile92/Mizaji-qpp) · [Live Demo](https://mizaji-app.netlify.app) |
 
-### Developer Utilities
+### Browser Extensions & Utilities
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **[FB Topic Mute](https://github.com/evile92/FB-Topic-Mute)** | Zero-dependency Chromium Manifest V3 extension that hides Facebook feed posts matching muted keywords with Arabic & English normalization, Unicode whole-word matching, and comment/Reels isolation. | `JavaScript` `Manifest V3` `DOM API` | [Repo](https://github.com/evile92/FB-Topic-Mute) |
 | **[Antigravity RTL & BiDi Fix](https://github.com/evile92/antigravity-rtl-fix)** | Lightweight utility fixing Right-to-Left (RTL) text direction and mixed Arabic/English alignment in Google Antigravity's Agent Manager chat interface. | `Python` `CSS` `BiDi / RTL` | [Repo](https://github.com/evile92/antigravity-rtl-fix) |
 
 ---
